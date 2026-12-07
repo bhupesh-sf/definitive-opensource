@@ -2,6 +2,7 @@
 
 ## Potentially Abandoned:
 - WebUI Forge
+- Fooocus
 - GPT crawler
 - GPT4ALL
 - R2R
@@ -9,6 +10,7 @@
 - Persepolis
 - zsh-autosuggestions
 - Quill
+- Script Kit
 - Second Me
 - GitHub Desktop - The Linux Fork
 - CodiMD
@@ -21,6 +23,7 @@
 
 ## Archived:
 - File Browser
+- Ueli
 - windsurf.vim
 - UI-TARS
 - Airweave
@@ -38,6 +41,7 @@
 - Spotube (Moved to: https://github.com/team-spotube/spotube)
 - Supersonic (Moved to: https://github.com/supersonic-app/supersonic)
 - Homer (Moved to: https://github.com/homer-dashboard/homer)
+- Sandstorm (Moved to: https://github.com/sandstorm-org/sandstorm)
 - WSL Manager (Moved to: https://github.com/bostrot/wslmanager)
 - Omarchy (Moved to: https://github.com/omacom/omarchy)
 - WinBoat (Moved to: https://github.com/winboat-org/winboat)
