@@ -23,6 +23,7 @@
 
 ## Archived:
 - Tabby
+- Hammerspoon
 - File Browser
 - Ueli
 - windsurf.vim
@@ -44,6 +45,7 @@
 - Supersonic (Moved to: https://github.com/supersonic-app/supersonic)
 - Homer (Moved to: https://github.com/homer-dashboard/homer)
 - Sandstorm (Moved to: https://github.com/sandstorm-org/sandstorm)
+- audiobookshelf (Moved to: https://github.com/audiobookshelf/audiobookshelf)
 - WSL Manager (Moved to: https://github.com/bostrot/wslmanager)
 - Omarchy (Moved to: https://github.com/omacom/omarchy)
 - WinBoat (Moved to: https://github.com/winboat-org/winboat)
